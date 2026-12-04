@@ -27,8 +27,8 @@ from pandas.api.types import (
 # CONFIG
 # --------------------------------------------------------------------------
 PROJECT_ID = "prj-prod-dataplatform"
-TABLE_1 = "worktable_data_analysis.b_scorev4_outbound_voice_features_v1_1_20261124"  # <-- change
-TABLE_2 = "worktable_data_analysis.b_scorev4_outbound_voice_features_vm1_20261119"  # <-- change
+TABLE_1 = "worktable_data_analysis.b_scorev4_contact_features_extended_vm2_20261124"  # <-- change
+TABLE_2 = "worktable_data_analysis.b_scorev4_contact_features_extended_vm2_20261119"  # <-- change
 KEYS = [
     "customer_id",
     "obs_date",
