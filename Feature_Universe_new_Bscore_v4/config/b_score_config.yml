@@ -14,7 +14,7 @@ schemas:
   schema3: dap_ds_poweruser_playground
 
 tab: b_scorev4
-ver: vm2
+ver: vm2_1
 
 obdate: '2026-11-24'   # Observation date - update for each scoring run
 sdate: '2023-01-01'    # Start date for training window
